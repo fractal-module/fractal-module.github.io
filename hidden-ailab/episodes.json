@@ -1,6 +1,6 @@
 {
  "updated": "2026-11-29",
- "count": 31,
+ "count": 32,
  "series": [
   "AI 한 단어",
   "AI 원리",
@@ -758,6 +758,34 @@
     {
      "name": "한 장 정리 받기",
      "path": "files/AI랩_31_한장정리.pdf"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "date": "2026-11-29",
+   "title": "AI 한 단어 #2 컨텍스트 창(AI가 앞말을 잊는 이유·뿌리·넘치면·대처 4가지)",
+   "series": "AI 한 단어",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgTArr9ptoq/",
+   "hook": "긴 대화에서 AI가 앞에서 한 말을 잊는 이유, 「컨텍스트 창」 하나로 설명돼요.",
+   "summary": "[이름의 뿌리] context는 라틴어 con(함께) + texere(짜다)에서 왔어요. text(글)와 뿌리가 같아요. 앞뒤가 함께 짜인 글 = 맥락.",
+   "tags": [
+    "32",
+    "AI용어",
+    "컨텍스트",
+    "AI공부"
+   ],
+   "sources": [
+    "OpenAI Help 「Context window full」 (each message and reply counts; branch to new chat)",
+    "OpenAI API conversation state (context window = max tokens; oldest messages dropped)",
+    "Etymonline context (Latin contextus, com- + texere 'to weave')",
+    "help.openai.com/en/articles/20001639",
+    "developers.openai.com/api/docs/guides/conversation-state"
+   ],
+   "materials": [
+    {
+     "name": "한 장 정리 받기",
+     "path": "files/AI랩_32_한장정리.pdf"
     }
    ]
   }
