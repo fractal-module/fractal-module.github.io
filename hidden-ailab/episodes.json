@@ -1,6 +1,6 @@
 {
  "updated": "2026-11-29",
- "count": 32,
+ "count": 31,
  "series": [
   "AI 한 단어",
   "AI 원리",
@@ -24,7 +24,12 @@
     "은밀한노하우"
    ],
    "sources": [],
-   "materials": []
+   "materials": [
+    {
+     "name": "한 장 정리 받기",
+     "path": "files/AI랩_01_한장정리.pdf"
+    }
+   ]
   },
   {
    "n": 2,
@@ -41,7 +46,12 @@
     "AI공부"
    ],
    "sources": [],
-   "materials": []
+   "materials": [
+    {
+     "name": "한 장 정리 받기",
+     "path": "files/AI랩_02_한장정리.pdf"
+    }
+   ]
   },
   {
    "n": 3,
@@ -59,7 +69,12 @@
     "은밀한노하우"
    ],
    "sources": [],
-   "materials": []
+   "materials": [
+    {
+     "name": "한 장 정리 받기",
+     "path": "files/AI랩_03_한장정리.pdf"
+    }
+   ]
   },
   {
    "n": 4,
@@ -76,7 +91,12 @@
     "무료AI"
    ],
    "sources": [],
-   "materials": []
+   "materials": [
+    {
+     "name": "한 장 정리 받기",
+     "path": "files/AI랩_04_한장정리.pdf"
+    }
+   ]
   },
   {
    "n": 5,
@@ -93,7 +113,12 @@
     "캡컷대안"
    ],
    "sources": [],
-   "materials": []
+   "materials": [
+    {
+     "name": "한 장 정리 받기",
+     "path": "files/AI랩_05_한장정리.pdf"
+    }
+   ]
   },
   {
    "n": 6,
@@ -110,7 +135,12 @@
     "업무자동화"
    ],
    "sources": [],
-   "materials": []
+   "materials": [
+    {
+     "name": "한 장 정리 받기",
+     "path": "files/AI랩_06_한장정리.pdf"
+    }
+   ]
   },
   {
    "n": 7,
@@ -130,7 +160,12 @@
     "자기계발"
    ],
    "sources": [],
-   "materials": []
+   "materials": [
+    {
+     "name": "한 장 정리 받기",
+     "path": "files/AI랩_07_한장정리.pdf"
+    }
+   ]
   },
   {
    "n": 8,
@@ -147,7 +182,12 @@
     "공부법"
    ],
    "sources": [],
-   "materials": []
+   "materials": [
+    {
+     "name": "한 장 정리 받기",
+     "path": "files/AI랩_08_한장정리.pdf"
+    }
+   ]
   },
   {
    "n": 9,
@@ -164,7 +204,12 @@
     "오픈소스"
    ],
    "sources": [],
-   "materials": []
+   "materials": [
+    {
+     "name": "한 장 정리 받기",
+     "path": "files/AI랩_09_한장정리.pdf"
+    }
+   ]
   },
   {
    "n": 10,
@@ -181,7 +226,12 @@
     "사진복원"
    ],
    "sources": [],
-   "materials": []
+   "materials": [
+    {
+     "name": "한 장 정리 받기",
+     "path": "files/AI랩_10_한장정리.pdf"
+    }
+   ]
   },
   {
    "n": 11,
@@ -198,27 +248,15 @@
     "회의록"
    ],
    "sources": [],
-   "materials": []
+   "materials": [
+    {
+     "name": "한 장 정리 받기",
+     "path": "files/AI랩_11_한장정리.pdf"
+    }
+   ]
   },
   {
    "n": 12,
-   "date": "2026-11-28",
-   "title": "영어 PDF 모양 그대로 한국어로 (PDFMathTranslate)",
-   "series": "무료 도구",
-   "reel": "https://www.instagram.com/hidden.ailab/reel/DgQN87UpMdX/",
-   "hook": "영어 PDF, 번역기에 붙이면 표·그림 다 깨지죠?",
-   "summary": "'PDFMathTranslate'는 영어 PDF를 원래 모양 그대로 한국어로 옮겨 주는 무료 오픈소스예요(AGPL-3.0, 깃허브 별 3.8만+, 학회 EMNLP 2025 발표).",
-   "tags": [
-    "AI",
-    "PDF번역",
-    "논문번역",
-    "오픈소스"
-   ],
-   "sources": [],
-   "materials": []
-  },
-  {
-   "n": 13,
    "date": "2026-11-28",
    "title": "영어 PDF 모양 그대로 한국어로 (PDFMathTranslate) - 소음 고친 판으로 교체",
    "series": "무료 도구",
@@ -232,10 +270,15 @@
     "오픈소스"
    ],
    "sources": [],
-   "materials": []
+   "materials": [
+    {
+     "name": "한 장 정리 받기",
+     "path": "files/AI랩_12_한장정리.pdf"
+    }
+   ]
   },
   {
-   "n": 14,
+   "n": 13,
    "date": "2026-11-28",
    "title": "마이크로소프트 무료 윈도우 도구 파워토이즈(PowerToys)",
    "series": "무료 도구",
@@ -249,10 +292,15 @@
     "무료프로그램"
    ],
    "sources": [],
-   "materials": []
+   "materials": [
+    {
+     "name": "한 장 정리 받기",
+     "path": "files/AI랩_13_한장정리.pdf"
+    }
+   ]
   },
   {
-   "n": 15,
+   "n": 14,
    "date": "2026-11-28",
    "title": "폰 사진을 컴퓨터로 바로 무료 앱 로컬센드(LocalSend)",
    "series": "무료 도구",
@@ -266,10 +314,15 @@
     "오픈소스"
    ],
    "sources": [],
-   "materials": []
+   "materials": [
+    {
+     "name": "한 장 정리 받기",
+     "path": "files/AI랩_14_한장정리.pdf"
+    }
+   ]
   },
   {
-   "n": 16,
+   "n": 15,
    "date": "2026-11-28",
    "title": "사진 속 사람·물건 AI로 지우기 무료 아이오페인트(IOPaint)",
    "series": "무료 도구",
@@ -283,10 +336,15 @@
     "오픈소스"
    ],
    "sources": [],
-   "materials": []
+   "materials": [
+    {
+     "name": "한 장 정리 받기",
+     "path": "files/AI랩_15_한장정리.pdf"
+    }
+   ]
   },
   {
-   "n": 17,
+   "n": 16,
    "date": "2026-11-28",
    "title": "PDF 작업 내 컴퓨터에서 무료 스털링 PDF(Stirling PDF)",
    "series": "무료 도구",
@@ -300,10 +358,15 @@
     "오픈소스"
    ],
    "sources": [],
-   "materials": []
+   "materials": [
+    {
+     "name": "한 장 정리 받기",
+     "path": "files/AI랩_16_한장정리.pdf"
+    }
+   ]
   },
   {
-   "n": 18,
+   "n": 17,
    "date": "2026-11-28",
    "title": "챗GPT 같은 화면 내 컴퓨터에서 무료 오픈 웹UI(Open WebUI)",
    "series": "무료 도구",
@@ -317,10 +380,15 @@
     "오픈소스"
    ],
    "sources": [],
-   "materials": []
+   "materials": [
+    {
+     "name": "한 장 정리 받기",
+     "path": "files/AI랩_17_한장정리.pdf"
+    }
+   ]
   },
   {
-   "n": 19,
+   "n": 18,
    "date": "2026-11-28",
    "title": "내 컴퓨터에서 AI 앱 하나로 무료 LM Studio",
    "series": "무료 도구",
@@ -334,10 +402,15 @@
     "AI모델"
    ],
    "sources": [],
-   "materials": []
+   "materials": [
+    {
+     "name": "한 장 정리 받기",
+     "path": "files/AI랩_18_한장정리.pdf"
+    }
+   ]
   },
   {
-   "n": 20,
+   "n": 19,
    "date": "2026-11-28",
    "title": "어려운 AI 프로그램 클릭 한 번에 설치 피노키오(Pinokio)",
    "series": "무료 도구",
@@ -351,10 +424,15 @@
     "오픈소스"
    ],
    "sources": [],
-   "materials": []
+   "materials": [
+    {
+     "name": "한 장 정리 받기",
+     "path": "files/AI랩_19_한장정리.pdf"
+    }
+   ]
   },
   {
-   "n": 21,
+   "n": 20,
    "date": "2026-11-28",
    "title": "출처 달린 AI 검색 내 컴퓨터에 무료 베인(Vane 옛 퍼플렉시카)",
    "series": "무료 도구",
@@ -368,10 +446,15 @@
     "오픈소스"
    ],
    "sources": [],
-   "materials": []
+   "materials": [
+    {
+     "name": "한 장 정리 받기",
+     "path": "files/AI랩_20_한장정리.pdf"
+    }
+   ]
   },
   {
-   "n": 22,
+   "n": 21,
    "date": "2026-11-28",
    "title": "AI한테 웹사이트 시킬 때 쓰는 UI 용어 16",
    "series": "AI 활용",
@@ -385,10 +468,15 @@
     "바이브코딩"
    ],
    "sources": [],
-   "materials": []
+   "materials": [
+    {
+     "name": "한 장 정리 받기",
+     "path": "files/AI랩_21_한장정리.pdf"
+    }
+   ]
   },
   {
-   "n": 23,
+   "n": 22,
    "date": "2026-11-28",
    "title": "무료 AI 도구로 혼자 꾸리는 AI 사무실 연결 지도(총정리)",
    "series": "AI 활용",
@@ -402,10 +490,15 @@
     "오픈소스"
    ],
    "sources": [],
-   "materials": []
+   "materials": [
+    {
+     "name": "한 장 정리 받기",
+     "path": "files/AI랩_22_한장정리.pdf"
+    }
+   ]
   },
   {
-   "n": 24,
+   "n": 23,
    "date": "2026-11-28",
    "title": "챗GPT에 말하면 캡컷이 편집 캡컷 공식 플러그인",
    "series": "무료 도구",
@@ -419,10 +512,15 @@
     "영상자동화"
    ],
    "sources": [],
-   "materials": []
+   "materials": [
+    {
+     "name": "한 장 정리 받기",
+     "path": "files/AI랩_23_한장정리.pdf"
+    }
+   ]
   },
   {
-   "n": 25,
+   "n": 24,
    "date": "2026-11-28",
    "title": "AI 직원 7명 더 에이전시(The Agency) 무료 오픈소스",
    "series": "AI 활용",
@@ -436,10 +534,15 @@
     "오픈소스"
    ],
    "sources": [],
-   "materials": []
+   "materials": [
+    {
+     "name": "한 장 정리 받기",
+     "path": "files/AI랩_24_한장정리.pdf"
+    }
+   ]
   },
   {
-   "n": 26,
+   "n": 25,
    "date": "2026-11-28",
    "title": "논문·자료 찾기 무료 AI 5종(구글 학술검색·시맨틱 스칼라·리서치 래빗·노트북LM·조테로)",
    "series": "AI 활용",
@@ -457,10 +560,15 @@
     "researchrabbit.ai/pricing (Free Forever, RR+)",
     "zotero.org/support/word_processor_plugin_usage (Word 플러그인 함께 설치)"
    ],
-   "materials": []
+   "materials": [
+    {
+     "name": "한 장 정리 받기",
+     "path": "files/AI랩_25_한장정리.pdf"
+    }
+   ]
   },
   {
-   "n": 27,
+   "n": 26,
    "date": "2026-11-28",
    "title": "챗GPT에게 내 질문에 맞는 분석 고르게 하기(요약·차이·관계·예측·원인 5갈래)",
    "series": "AI 활용",
@@ -477,10 +585,15 @@
     "help.openai.com/en/articles/8437071 (data analysis, .xlsx/.csv)",
     "help.openai.com/en/articles/8555545 (Free 3 files/day, spreadsheet ~50MB)"
    ],
-   "materials": []
+   "materials": [
+    {
+     "name": "한 장 정리 받기",
+     "path": "files/AI랩_26_한장정리.pdf"
+    }
+   ]
   },
   {
-   "n": 28,
+   "n": 27,
    "date": "2026-11-28",
    "title": "내 문서 읽고 출처 달아 답하는 AI 내 컴퓨터에 무료 애니씽LLM(AnythingLLM)",
    "series": "무료 도구",
@@ -494,10 +607,15 @@
     "문서요약"
    ],
    "sources": [],
-   "materials": []
+   "materials": [
+    {
+     "name": "한 장 정리 받기",
+     "path": "files/AI랩_27_한장정리.pdf"
+    }
+   ]
   },
   {
-   "n": 29,
+   "n": 28,
    "date": "2026-11-28",
    "title": "AI로 앱 만들 때 깃 기본기 4(커밋·되돌리기·푸시·브랜치)",
    "series": "AI 활용",
@@ -514,10 +632,15 @@
     "git-scm.com (free and open source)",
     "github.com/pricing (Free: 무제한 공개"
    ],
-   "materials": []
+   "materials": [
+    {
+     "name": "한 장 정리 받기",
+     "path": "files/AI랩_28_한장정리.pdf"
+    }
+   ]
   },
   {
-   "n": 30,
+   "n": 29,
    "date": "2026-11-28",
    "title": "챗GPT가 내 문장을 읽는 법 4단계(토큰·숫자·어텐션·다음 단어)",
    "series": "AI 원리",
@@ -534,10 +657,15 @@
     "help.openai.com/en/articles/4936856 (tokens, ~4 chars/token English)",
     "Vaswani et al. 2017 Attention Is All You Need (어텐션)"
    ],
-   "materials": []
+   "materials": [
+    {
+     "name": "한 장 정리 받기",
+     "path": "files/AI랩_29_한장정리.pdf"
+    }
+   ]
   },
   {
-   "n": 31,
+   "n": 30,
    "date": "2026-11-28",
    "title": "AI 답이 맞는지 30초 확인 3가지(출처·날짜·원문)",
    "series": "AI 활용",
@@ -554,10 +682,15 @@
     "help.openai.com/en/articles/9237897 (search sources, check date/authoritative)",
     "help.openai.com/en/articles/8313428 (treat as first draft, verify quotes/data/references, fabricated citations)"
    ],
-   "materials": []
+   "materials": [
+    {
+     "name": "한 장 정리 받기",
+     "path": "files/AI랩_30_한장정리.pdf"
+    }
+   ]
   },
   {
-   "n": 32,
+   "n": 31,
    "date": "2026-11-29",
    "title": "AI 한 단어 #1 노드와 엣지(왜 점과 선? 모서리·오일러·매듭·AI)",
    "series": "AI 한 단어",
@@ -574,7 +707,12 @@
     "Merriam-Webster node (Latin nodus 'knot')",
     "Britannica Königsberg bridge problem (Euler 1736, landmasses = vertices, bridges = edges)"
    ],
-   "materials": []
+   "materials": [
+    {
+     "name": "한 장 정리 받기",
+     "path": "files/AI랩_31_한장정리.pdf"
+    }
+   ]
   }
  ]
 }
