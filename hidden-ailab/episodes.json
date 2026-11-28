@@ -1,0 +1,612 @@
+{
+ "updated": "2026-11-29",
+ "count": 32,
+ "series": [
+  "AI 한 단어",
+  "AI 원리",
+  "AI 활용",
+  "무료 도구"
+ ],
+ "episodes": [
+  {
+   "n": 1,
+   "date": "2026-11-27",
+   "title": "AI 만든 사람의 사용법",
+   "series": "무료 도구",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgNYjiyJNuo/",
+   "folder": "20261126_AI만든사람사용법",
+   "hook": "AI 코딩 도구를 만든 사람은 이렇게 써요. 마지막이 제일 중요해요.",
+   "summary": "「클로드 코드」 개발자가 직접 공개한 사용법 4가지",
+   "tags": [
+    "AI",
+    "AI꿀팁",
+    "개발자",
+    "생산성",
+    "은밀한노하우"
+   ],
+   "sources": [],
+   "materials": []
+  },
+  {
+   "n": 2,
+   "date": "2026-11-27",
+   "title": "AI 용어: MCP 30초 정리",
+   "series": "AI 활용",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgOaR-3JhbL/",
+   "folder": "20261126_AI_MCP정리",
+   "hook": "요즘 AI 뉴스마다 나오는 MCP, 뭐길래 이렇게 난리일까요?",
+   "summary": "30초 정리",
+   "tags": [
+    "AI",
+    "MCP",
+    "AI용어",
+    "AI공부"
+   ],
+   "sources": [],
+   "materials": []
+  },
+  {
+   "n": 3,
+   "date": "2026-11-27",
+   "title": "카톡 나와의 채팅",
+   "series": "무료 도구",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgOrC-fJoyb/",
+   "folder": "20261125_카톡나와의채팅",
+   "hook": "카톡에 나만 쓰는 메모장이 있다",
+   "summary": "'나와의 채팅' 이렇게 써보세요.",
+   "tags": [
+    "카톡꿀팁",
+    "카카오톡",
+    "나와의채팅",
+    "폰꿀팁",
+    "은밀한노하우"
+   ],
+   "sources": [],
+   "materials": []
+  },
+  {
+   "n": 4,
+   "date": "2026-11-27",
+   "title": "스탠포드 무료 AI 비서 오픈자비스",
+   "series": "무료 도구",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgO46mjpxPV/",
+   "folder": "20261127_오픈자비스",
+   "hook": "스탠포드가 무료 AI 비서를 공개했대요",
+   "summary": "이름은 '오픈자비스'. 스탠포드 연구실이 내놓은 오픈소스예요.",
+   "tags": [
+    "AI",
+    "스탠포드",
+    "AI비서",
+    "무료AI"
+   ],
+   "sources": [],
+   "materials": []
+  },
+  {
+   "n": 5,
+   "date": "2026-11-27",
+   "title": "무료 영상 편집기 오픈컷",
+   "series": "무료 도구",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgPNFf7pR9w/",
+   "folder": "20261127_오픈컷",
+   "hook": "깃허브 별 10만 개 가까이 모인 무료 영상 편집기",
+   "summary": "이름은 '오픈컷'. 캡컷 같은 편집기를 누구나 무료로 쓰게 만든 오픈소스예요.",
+   "tags": [
+    "AI",
+    "영상편집",
+    "무료편집기",
+    "캡컷대안"
+   ],
+   "sources": [],
+   "materials": []
+  },
+  {
+   "n": 6,
+   "date": "2026-11-27",
+   "title": "마이크로소프트 무료 문서 변환 마크잇다운",
+   "series": "무료 도구",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgPOCReJS46/",
+   "folder": "20261127_마크잇다운",
+   "hook": "PDF·워드 파일, AI한테 그냥 올리고 있었다면",
+   "summary": "이름은 '마크잇다운'. 마이크로소프트가 만든 무료 오픈소스예요(깃허브 별 20만 가까이).",
+   "tags": [
+    "AI",
+    "마크다운",
+    "마이크로소프트",
+    "업무자동화"
+   ],
+   "sources": [],
+   "materials": []
+  },
+  {
+   "n": 7,
+   "date": "2026-11-27",
+   "title": "유튜브 강의 AI가 대신 보고 정리 (제미나이 노트북)",
+   "series": "무료 도구",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgPdDixJve4/",
+   "folder": "20261127_제미나이노트북",
+   "hook": "저장만 해 두고 못 본 유튜브 강의, 쌓여 있다면",
+   "summary": "구글의 무료 도구 '노트북LM'이 올해 7월 '제미나이 노트북'으로 이름을 바꿨어요(쓰던 링크는 그대로 이어져요).",
+   "tags": [
+    "AI",
+    "제미나이",
+    "노트북LM",
+    "유튜브공부",
+    "AI활용",
+    "공부법",
+    "자기계발"
+   ],
+   "sources": [],
+   "materials": []
+  },
+  {
+   "n": 8,
+   "date": "2026-11-27",
+   "title": "유튜브 강의 AI가 대신 보고 정리 90초판 (제미나이 노트북)",
+   "series": "무료 도구",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgPeOgKJhlw/",
+   "folder": "20261127_제미나이노트북90",
+   "hook": "저장만 해 두고 못 본 유튜브 강의, 쌓여 있다면",
+   "summary": "구글의 무료 도구 '노트북LM'이 올해 7월 '제미나이 노트북'으로 이름을 바꿨어요(쓰던 링크는 그대로 이어져요).",
+   "tags": [
+    "AI",
+    "노트북LM",
+    "제미나이",
+    "공부법"
+   ],
+   "sources": [],
+   "materials": []
+  },
+  {
+   "n": 9,
+   "date": "2026-11-27",
+   "title": "AI 구독료 0원 내 컴퓨터에서 (올라마)",
+   "series": "무료 도구",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgPnfxRpa8-/",
+   "folder": "20261127_올라마",
+   "hook": "매달 나가는 AI 구독료, 내 컴퓨터에서 무료로 돌릴 수 있다면?",
+   "summary": "'올라마(Ollama)'는 AI 모델을 내 컴퓨터에 내려받아 직접 돌려 주는 무료 오픈소스예요(MIT 라이선스, 깃허브 별 18만+).",
+   "tags": [
+    "AI",
+    "올라마",
+    "로컬AI",
+    "오픈소스"
+   ],
+   "sources": [],
+   "materials": []
+  },
+  {
+   "n": 10,
+   "date": "2026-11-27",
+   "title": "무료 AI 사진 키우기 업스케일(Upscayl)",
+   "series": "무료 도구",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgPxIaRJMA0/",
+   "folder": "20261127_업스케일",
+   "hook": "작고 흐릿한 옛날 사진, 크게 키우면 깨져서 속상하셨죠?",
+   "summary": "'업스케일(Upscayl)'은 작은 사진을 AI가 크게 키우면서 빠진 디테일을 채워 주는 무료 오픈소스 앱이에요(AGPL-3.0, 깃허브 별 5.3만+, 지금 2.15 버전).",
+   "tags": [
+    "AI",
+    "업스케일",
+    "사진화질",
+    "사진복원"
+   ],
+   "sources": [],
+   "materials": []
+  },
+  {
+   "n": 11,
+   "date": "2026-11-28",
+   "title": "무료 받아쓰기 앱 버즈(Buzz) 회의 녹음을 글로",
+   "series": "무료 도구",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgP-V0SJKkS/",
+   "folder": "20261128_버즈",
+   "hook": "회의 녹음, 다시 들으면서 받아 적느라 몇 시간씩 쓰셨죠?",
+   "summary": "'버즈(Buzz)'는 녹음 파일을 인터넷 없이 내 컴퓨터에서 바로 글로 받아써 주는 무료 오픈소스 앱이에요(MIT 라이선스, 깃허브 별 2.3만+, Whisper 기반).",
+   "tags": [
+    "AI",
+    "버즈",
+    "받아쓰기",
+    "회의록"
+   ],
+   "sources": [],
+   "materials": []
+  },
+  {
+   "n": 12,
+   "date": "2026-11-28",
+   "title": "영어 PDF 모양 그대로 한국어로 (PDFMathTranslate)",
+   "series": "무료 도구",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgQN87UpMdX/",
+   "folder": "20261128_PDF번역",
+   "hook": "영어 PDF, 번역기에 붙이면 표·그림 다 깨지죠?",
+   "summary": "'PDFMathTranslate'는 영어 PDF를 원래 모양 그대로 한국어로 옮겨 주는 무료 오픈소스예요(AGPL-3.0, 깃허브 별 3.8만+, 학회 EMNLP 2025 발표).",
+   "tags": [
+    "AI",
+    "PDF번역",
+    "논문번역",
+    "오픈소스"
+   ],
+   "sources": [],
+   "materials": []
+  },
+  {
+   "n": 13,
+   "date": "2026-11-28",
+   "title": "영어 PDF 모양 그대로 한국어로 (PDFMathTranslate) - 소음 고친 판으로 교체",
+   "series": "무료 도구",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgQWNwEJrFW/",
+   "folder": "20261128_PDF번역",
+   "hook": "영어 PDF, 번역기에 붙이면 표·그림 다 깨지죠?",
+   "summary": "'PDFMathTranslate'는 영어 PDF를 원래 모양 그대로 한국어로 옮겨 주는 무료 오픈소스예요(AGPL-3.0, 깃허브 별 3.8만+, 학회 EMNLP 2025 발표).",
+   "tags": [
+    "AI",
+    "PDF번역",
+    "논문번역",
+    "오픈소스"
+   ],
+   "sources": [],
+   "materials": []
+  },
+  {
+   "n": 14,
+   "date": "2026-11-28",
+   "title": "마이크로소프트 무료 윈도우 도구 파워토이즈(PowerToys)",
+   "series": "무료 도구",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgQgvippCFz/",
+   "folder": "20261128_파워토이즈",
+   "hook": "마이크로소프트가 만든 무료 윈도우 도구 모음, 아직 안 깔아 보셨죠?",
+   "summary": "'파워토이즈(PowerToys)'는 마이크로소프트가 직접 만든 무료 오픈소스 도구 모음이에요(MIT, 깃허브 별 14만+, 도구 30개 넘게).",
+   "tags": [
+    "AI",
+    "파워토이즈",
+    "윈도우꿀팁",
+    "무료프로그램"
+   ],
+   "sources": [],
+   "materials": []
+  },
+  {
+   "n": 15,
+   "date": "2026-11-28",
+   "title": "폰 사진을 컴퓨터로 바로 무료 앱 로컬센드(LocalSend)",
+   "series": "무료 도구",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgQhBj1J_NF/",
+   "folder": "20261128_로컬센드",
+   "hook": "폰 사진 컴퓨터로 옮길 때, 아직도 메신저로 나에게 보내세요?",
+   "summary": "'로컬센드(LocalSend)'는 같은 와이파이 안의 기기끼리 파일을 바로 주고받는 무료 오픈소스 앱이에요(Apache-2.0, 깃허브 별 10만+).",
+   "tags": [
+    "무료앱",
+    "로컬센드",
+    "파일전송",
+    "오픈소스"
+   ],
+   "sources": [],
+   "materials": []
+  },
+  {
+   "n": 16,
+   "date": "2026-11-28",
+   "title": "사진 속 사람·물건 AI로 지우기 무료 아이오페인트(IOPaint)",
+   "series": "무료 도구",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgRA_JdJblE/",
+   "folder": "20261128_아이오페인트",
+   "hook": "사진 속 지나가는 사람 하나 지우려고, 아직도 유료 앱 찾으세요?",
+   "summary": "'아이오페인트(IOPaint)'는 사진 속 필요 없는 사람·물건·전선·글자를 AI로 지워 주는 무료 오픈소스 도구예요(Apache-2.0, 깃허브 별 2.3만+, 예전 이름 라마 클리너).",
+   "tags": [
+    "무료AI",
+    "아이오페인트",
+    "사진지우개",
+    "오픈소스"
+   ],
+   "sources": [],
+   "materials": []
+  },
+  {
+   "n": 17,
+   "date": "2026-11-28",
+   "title": "PDF 작업 내 컴퓨터에서 무료 스털링 PDF(Stirling PDF)",
+   "series": "무료 도구",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgRBZbVpM7n/",
+   "folder": "20261128_스털링PDF",
+   "hook": "PDF 합치기·용량 줄이기, 아직도 낯선 사이트에 파일 올리세요?",
+   "summary": "'스털링 PDF(Stirling PDF)'는 내 컴퓨터에서 PDF를 편집·변환하는 오픈소스 도구예요(깃허브 별 9.7만+, 개인과 5명 이하 팀은 무료).",
+   "tags": [
+    "무료툴",
+    "스털링PDF",
+    "PDF편집",
+    "오픈소스"
+   ],
+   "sources": [],
+   "materials": []
+  },
+  {
+   "n": 18,
+   "date": "2026-11-28",
+   "title": "챗GPT 같은 화면 내 컴퓨터에서 무료 오픈 웹UI(Open WebUI)",
+   "series": "무료 도구",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgRFwh0p6wG/",
+   "folder": "20261128_오픈웹UI",
+   "hook": "챗GPT 같은 화면을 내 컴퓨터에서, 구독료 없이 쓸 수 있다면요?",
+   "summary": "'오픈 웹UI(Open WebUI)'는 인터넷 없이도 돌아가게 만든 오픈소스 AI 채팅 화면이에요(깃허브 별 15.9만+).",
+   "tags": [
+    "무료AI",
+    "오픈웹UI",
+    "올라마",
+    "오픈소스"
+   ],
+   "sources": [],
+   "materials": []
+  },
+  {
+   "n": 19,
+   "date": "2026-11-28",
+   "title": "내 컴퓨터에서 AI 앱 하나로 무료 LM Studio",
+   "series": "무료 도구",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgRMV0FJmcm/",
+   "folder": "20261128_엘엠스튜디오",
+   "hook": "내 컴퓨터에서 AI 돌리기, 앱 하나 깔면 끝이라면요?",
+   "summary": "'LM Studio'는 AI 모델을 찾고, 받고, 대화하는 걸 한 화면에서 다 하는 무료 데스크톱 앱이에요.",
+   "tags": [
+    "무료AI",
+    "LMStudio",
+    "로컬AI",
+    "AI모델"
+   ],
+   "sources": [],
+   "materials": []
+  },
+  {
+   "n": 20,
+   "date": "2026-11-28",
+   "title": "어려운 AI 프로그램 클릭 한 번에 설치 피노키오(Pinokio)",
+   "series": "무료 도구",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgRSpARJ103/",
+   "folder": "20261128_피노키오",
+   "hook": "깃허브 AI 프로그램, 설치하다 명령어에서 막히셨죠?",
+   "summary": "'피노키오(Pinokio)'는 오픈소스 AI 앱을 클릭 한 번으로 설치·실행하게 해 주는 무료 오픈소스 런처예요(MIT, 깃허브 별 8.4천+).",
+   "tags": [
+    "무료AI",
+    "피노키오",
+    "AI설치",
+    "오픈소스"
+   ],
+   "sources": [],
+   "materials": []
+  },
+  {
+   "n": 21,
+   "date": "2026-11-28",
+   "title": "출처 달린 AI 검색 내 컴퓨터에 무료 베인(Vane 옛 퍼플렉시카)",
+   "series": "무료 도구",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgRTEMrJ4qT/",
+   "folder": "20261128_베인검색",
+   "hook": "AI 검색, 내가 뭘 찾았는지 남한테 넘기기 싫다면요?",
+   "summary": "'베인(Vane)'은 출처까지 달아 주는 AI 답변 엔진을 내 컴퓨터에 두는 무료 오픈소스예요(예전 이름 퍼플렉시카, MIT, 깃허브 별 3.8만+).",
+   "tags": [
+    "무료AI",
+    "AI검색",
+    "베인",
+    "오픈소스"
+   ],
+   "sources": [],
+   "materials": []
+  },
+  {
+   "n": 22,
+   "date": "2026-11-28",
+   "title": "AI한테 웹사이트 시킬 때 쓰는 UI 용어 16",
+   "series": "AI 활용",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgRZCbzJ51i/",
+   "folder": "20261128_UI용어16",
+   "hook": "AI한테 \"예쁘게 만들어 줘\"라고만 하면, 늘 비슷한 화면이 나오죠?",
+   "summary": "디자이너들이 쓰는 이름으로 콕 집어 말하면 AI가 정확히 그걸 만들어 줘요. 저장해 두고 필요할 때 꺼내 쓰세요.",
+   "tags": [
+    "AI활용",
+    "웹디자인",
+    "UI용어",
+    "바이브코딩"
+   ],
+   "sources": [],
+   "materials": []
+  },
+  {
+   "n": 23,
+   "date": "2026-11-28",
+   "title": "무료 AI 도구로 혼자 꾸리는 AI 사무실 연결 지도(총정리)",
+   "series": "AI 활용",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgRb4F9JcS_/",
+   "folder": "20261128_AI사무실지도",
+   "hook": "무료 AI 도구, 하나씩 깔아만 두고 따로따로 쓰고 계셨죠?",
+   "summary": "지금까지 소개한 무료 도구 12개를 이어 붙이면, 혼자서도 팀처럼 일하는 AI 사무실이 돼요. 저장해 두고 하나씩 따라 해 보세요.",
+   "tags": [
+    "무료AI",
+    "AI도구",
+    "AI사무실",
+    "오픈소스"
+   ],
+   "sources": [],
+   "materials": []
+  },
+  {
+   "n": 24,
+   "date": "2026-11-28",
+   "title": "챗GPT에 말하면 캡컷이 편집 캡컷 공식 플러그인",
+   "series": "무료 도구",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgRcYJRJ3Nr/",
+   "folder": "20261128_캡컷챗GPT",
+   "hook": "영상 편집, 이제 챗GPT에 말로 시키면 된다면요?",
+   "summary": "캡컷이 공식으로 내놓은 '챗GPT용 캡컷 플러그인'이에요. 대화창에서 캡컷의 편집 도구를 그대로 써요.",
+   "tags": [
+    "AI영상편집",
+    "캡컷",
+    "챗GPT",
+    "영상자동화"
+   ],
+   "sources": [],
+   "materials": []
+  },
+  {
+   "n": 25,
+   "date": "2026-11-28",
+   "title": "AI 직원 7명 더 에이전시(The Agency) 무료 오픈소스",
+   "series": "AI 활용",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgRdU-Tp3Fl/",
+   "folder": "20261128_AI직원7명",
+   "hook": "혼자 일하는데, 팀이 있으면 좋겠다고 생각해 본 적 있죠?",
+   "summary": "깃허브의 '더 에이전시(The Agency)'는 분야별 AI 전문가 역할을 230개 넘게 모아 둔 무료 오픈소스예요(MIT, 깃허브 별 17만+). 다 깔 필요 없이 7명부터 데려오세요.",
+   "tags": [
+    "AI에이전트",
+    "1인회사",
+    "무료AI",
+    "오픈소스"
+   ],
+   "sources": [],
+   "materials": []
+  },
+  {
+   "n": 26,
+   "date": "2026-11-28",
+   "title": "논문·자료 찾기 무료 AI 5종(구글 학술검색·시맨틱 스칼라·리서치 래빗·노트북LM·조테로)",
+   "series": "AI 활용",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgRtjpfp9h9/",
+   "folder": "20261128_논문찾기",
+   "hook": "보고서나 논문 자료 찾을 때, 아직도 검색창에서 헤매고 계세요?",
+   "summary": "주제 한 줄만 있으면 무료 도구 5개가 이렇게 이어져요.",
+   "tags": [
+    "논문검색",
+    "무료AI",
+    "대학원생",
+    "보고서작성"
+   ],
+   "sources": [
+    "semanticscholar.org/about (Ai2, 2억 편+)",
+    "researchrabbit.ai/pricing (Free Forever, RR+)",
+    "zotero.org/support/word_processor_plugin_usage (Word 플러그인 함께 설치)"
+   ],
+   "materials": []
+  },
+  {
+   "n": 27,
+   "date": "2026-11-28",
+   "title": "챗GPT에게 내 질문에 맞는 분석 고르게 하기(요약·차이·관계·예측·원인 5갈래)",
+   "series": "AI 활용",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgR5OVdJUsy/",
+   "folder": "20261128_분석고르기",
+   "hook": "챗GPT에 데이터 분석을 시켰는데 엉뚱한 답이 나왔다면, 질문 종류부터 정해 보세요.",
+   "summary": "분석이 어려운 건 방법이 많아서가 아니라, 내 질문이 어떤 종류인지 몰라서예요. 질문은 다섯 갈래예요.",
+   "tags": [
+    "챗GPT활용",
+    "데이터분석",
+    "엑셀",
+    "무료AI"
+   ],
+   "sources": [
+    "help.openai.com/en/articles/8437071 (data analysis, .xlsx/.csv)",
+    "help.openai.com/en/articles/8555545 (Free 3 files/day, spreadsheet ~50MB)"
+   ],
+   "materials": []
+  },
+  {
+   "n": 28,
+   "date": "2026-11-28",
+   "title": "내 문서 읽고 출처 달아 답하는 AI 내 컴퓨터에 무료 애니씽LLM(AnythingLLM)",
+   "series": "무료 도구",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgSIR0GpTGg/",
+   "folder": "20261128_애니씽LLM",
+   "hook": "계약서·회의록·논문을 AI에게 읽히고 싶은데 파일을 밖으로 보내기 꺼려졌다면, 내 컴퓨터에서 도는 무료 앱이 있어요.",
+   "summary": "AnythingLLM은 깃허브 별 6.8만 개가 넘는 무료 오픈소스(MIT) 앱이에요. 윈도우·맥·리눅스용 데스크톱 앱이 있고, 회원 가입 없이 바로 써요.",
+   "tags": [
+    "AnythingLLM",
+    "무료AI",
+    "오픈소스",
+    "문서요약"
+   ],
+   "sources": [],
+   "materials": []
+  },
+  {
+   "n": 29,
+   "date": "2026-11-28",
+   "title": "AI로 앱 만들 때 깃 기본기 4(커밋·되돌리기·푸시·브랜치)",
+   "series": "AI 활용",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgSLwi9p54a/",
+   "folder": "20261128_깃기본기",
+   "hook": "AI로 앱 만들다 한 번에 망가졌던 적 있으세요? 깃 기본기 4개만 알면 다시 돌아갈 수 있어요.",
+   "summary": "[커밋] 프로젝트 파일 전부를 한 번에 찍어 두는 사진 한 장. 쌓이면 내 앱이 어떻게 바뀌어 왔는지 보이는 시간표가 돼요.",
+   "tags": [
+    "깃허브",
+    "AI코딩",
+    "바이브코딩",
+    "무료AI"
+   ],
+   "sources": [
+    "git-scm.com (free and open source)",
+    "github.com/pricing (Free: 무제한 공개"
+   ],
+   "materials": []
+  },
+  {
+   "n": 30,
+   "date": "2026-11-28",
+   "title": "챗GPT가 내 문장을 읽는 법 4단계(토큰·숫자·어텐션·다음 단어)",
+   "series": "AI 원리",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgSWWLaJ3-1/",
+   "folder": "20261128_문장읽는법",
+   "hook": "챗GPT는 내 문장을 정말 \"이해\"할까요? 속에서는 이 4단계가 아주 빠르게 반복돼요.",
+   "summary": "[1 자르기] 문장을 토큰이라는 조각으로 잘라요. 토큰은 단어일 수도, 단어의 일부일 수도 있어요(오픈AI 설명: 영어는 보통 글자 4개쯤이 토큰 1개).",
+   "tags": [
+    "챗GPT",
+    "AI원리",
+    "AI공부",
+    "무료AI"
+   ],
+   "sources": [
+    "help.openai.com/en/articles/4936856 (tokens, ~4 chars/token English)",
+    "Vaswani et al. 2017 Attention Is All You Need (어텐션)"
+   ],
+   "materials": []
+  },
+  {
+   "n": 31,
+   "date": "2026-11-28",
+   "title": "AI 답이 맞는지 30초 확인 3가지(출처·날짜·원문)",
+   "series": "AI 활용",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgSdoy2ppmV/",
+   "folder": "20261128_AI답확인",
+   "hook": "AI 답을 그대로 복사해 쓰셨나요? 30초만 이렇게 확인해 보세요.",
+   "summary": "AI는 그럴듯한 단어를 골라 답을 만들어서, 날짜·숫자·참고문헌을 지어낼 때가 있어요. 오픈AI 도움말도 답은 초안으로 보고, 숫자와 인용은 꼭 확인하라고 해요.",
+   "tags": [
+    "챗GPT",
+    "AI활용",
+    "팩트체크",
+    "무료AI"
+   ],
+   "sources": [
+    "help.openai.com/en/articles/9237897 (search sources, check date/authoritative)",
+    "help.openai.com/en/articles/8313428 (treat as first draft, verify quotes/data/references, fabricated citations)"
+   ],
+   "materials": []
+  },
+  {
+   "n": 32,
+   "date": "2026-11-29",
+   "title": "AI 한 단어 #1 노드와 엣지(왜 점과 선? 모서리·오일러·매듭·AI)",
+   "series": "AI 한 단어",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgSvs1hpZ5y/",
+   "folder": "20261129_노드와엣지",
+   "hook": "AI·자동화 그림에 꼭 나오는 노드와 엣지, 왜 「점」과 「선」일까요? 이름의 뿌리를 알면 안 잊어요.",
+   "summary": "[엣지 = 모서리] edge는 원래 칼날, 날카로운 가장자리라는 뜻. 정육면체에서 면과 면이 만나는 날카로운 선이 모서리(edge)예요. 뾰족한 끝점은 따로 꼭짓점(vertex).",
+   "tags": [
+    "AI용어",
+    "그래프",
+    "AI공부",
+    "무료AI"
+   ],
+   "sources": [
+    "Merriam-Webster node (Latin nodus 'knot')",
+    "Britannica Königsberg bridge problem (Euler 1736, landmasses = vertices, bridges = edges)"
+   ],
+   "materials": []
+  }
+ ]
+}

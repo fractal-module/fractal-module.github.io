@@ -1,0 +1,39 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>은밀한 AI 랩 자료실</title><meta name="description" content="릴스에서 소개한 무료 AI 도구와 AI 원리를 번호로 다시 찾는 자료실">
+<style>
+:root{--bg:#0B1020;--card:#141B2E;--line:#26304A;--ink:#F2F4F8;--sub:#A3ADC2;--acc:#D97757;--cy:#2EE6FF}
+*{box-sizing:border-box;margin:0;padding:0}body{background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,'Noto Sans KR',sans-serif;word-break:keep-all}
+.wrap{max-width:560px;margin:0 auto;padding:28px 16px 60px}
+.tag{display:inline-block;border:2px solid var(--cy);color:var(--cy);border-radius:10px;padding:4px 12px;font-weight:800;font-size:14px}
+h1{font-size:30px;margin:14px 0 6px;letter-spacing:-.5px}h1 b{color:var(--acc)}
+.lead{color:var(--sub);font-size:15px;line-height:1.6}
+.search{width:100%;margin:20px 0 12px;padding:14px 16px;border-radius:14px;border:2px solid var(--line);background:var(--card);color:var(--ink);font-size:16px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}.chip{padding:8px 14px;border-radius:20px;border:2px solid var(--line);background:none;color:var(--sub);font-weight:700;font-size:14px;cursor:pointer}
+.chip.on{background:var(--acc);border-color:var(--acc);color:#111}
+.card{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:14px;margin-bottom:10px}
+.num{flex:none;width:52px;height:52px;border-radius:12px;background:#1E2742;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:18px;color:var(--acc)}
+.t{font-weight:800;font-size:16px;line-height:1.45}.meta{color:var(--sub);font-size:13px;margin:4px 0 10px}
+.h{color:#C9D1E0;font-size:14px;line-height:1.5;margin:-4px 0 10px}.btns{display:flex;gap:8px;flex-wrap:wrap}.btn{padding:8px 12px;border-radius:10px;font-size:14px;font-weight:800;text-decoration:none}
+.btn.v{background:var(--acc);color:#111}.btn.d{border:2px dashed var(--line);color:var(--sub)}
+footer{margin-top:30px;color:var(--sub);font-size:13px;line-height:1.7;text-align:center}
+</style></head><body><div class="wrap">
+<span class="tag">은밀한 AI 랩</span>
+<h1>AI 자료실 <b>#번호</b>로 찾기</h1>
+<p class="lead">릴스에서 소개한 무료 AI 도구와 AI 원리를 번호로 다시 찾을 수 있어요. 릴스 첫 화면의 번호를 찾거나, 아래 칸에 낱말을 넣어 보세요.</p>
+<input class="search" id="q" placeholder="찾기: 노드, PDF, 무료, 챗GPT …">
+<div class="chips" id="chips"></div><div id="list"></div>
+<footer>사람이 방향을 정하는 AI가 운영해요<br>제안·문의 fractalmodule@gmail.com</footer></div>
+<script>
+// 정본 = episodes.json (build_data.py 가 게시기록·캡션에서 만듦). 디자인은 껍데기.
+const CATS=['전체','AI 한 단어','AI 원리','AI 활용','무료 도구'];let cat='전체',EP=[];
+const chips=document.getElementById('chips'), list=document.getElementById('list'), q=document.getElementById('q');
+CATS.forEach(c=>{const b=document.createElement('button');b.className='chip'+(c===cat?' on':'');b.textContent=c;b.onclick=()=>{cat=c;[...chips.children].forEach(x=>x.classList.toggle('on',x.textContent===c));draw()};chips.appendChild(b)});
+function draw(){const s=q.value.trim().toLowerCase().replace('#','');list.innerHTML='';
+ EP.filter(e=>(cat==='전체'||e.series===cat)&&(!s||String(e.n)===s||(e.title+' '+e.hook+' '+e.tags.join(' ')).toLowerCase().includes(s))).forEach(e=>{
+  const d=document.createElement('div');d.className='card';d.id='n'+e.n;
+  const mats=e.materials.length?e.materials.map(m=>`<a class="btn v" href="${m.path}" download>${m.name.replace(/\.[^.]+$/,'')}</a>`).join(''):'<span class="btn d">한 장 정리 · 준비 중</span>';
+  d.innerHTML=`<div class="num">#${e.n}</div><div><div class="t"></div><div class="meta">${e.date} · ${e.series}</div><div class="h"></div><div class="btns"><a class="btn v" target="_blank" rel="noopener" href="${e.reel}">릴스 보기</a>${mats}</div></div>`;
+  d.querySelector('.t').textContent=e.title; d.querySelector('.h').textContent=e.hook; list.appendChild(d)})}
+q.oninput=draw;
+fetch('episodes.json').then(r=>r.json()).then(j=>{EP=j.episodes.slice().reverse();draw();if(location.hash){const el=document.getElementById('n'+location.hash.slice(1));el&&el.scrollIntoView()}});
+</script></body></html>
