@@ -1,6 +1,6 @@
 {
  "updated": "2026-11-29",
- "count": 32,
+ "count": 31,
  "series": [
   "AI 한 단어",
   "AI 원리",
@@ -8,29 +8,6 @@
   "무료 도구"
  ],
  "episodes": [
-  {
-   "n": 1,
-   "date": "2026-11-27",
-   "title": "AI 만든 사람의 사용법",
-   "series": "무료 도구",
-   "reel": "https://www.instagram.com/hidden.ailab/reel/DgNYjiyJNuo/",
-   "hook": "AI 코딩 도구를 만든 사람은 이렇게 써요. 마지막이 제일 중요해요.",
-   "summary": "「클로드 코드」 개발자가 직접 공개한 사용법 4가지",
-   "tags": [
-    "AI",
-    "AI꿀팁",
-    "개발자",
-    "생산성",
-    "은밀한노하우"
-   ],
-   "sources": [],
-   "materials": [
-    {
-     "name": "한 장 정리 받기",
-     "path": "files/AI랩_01_한장정리.pdf"
-    }
-   ]
-  },
   {
    "n": 2,
    "date": "2026-11-27",
@@ -766,7 +743,7 @@
    "date": "2026-11-29",
    "title": "AI 한 단어 #2 컨텍스트 창(AI가 앞말을 잊는 이유·뿌리·넘치면·대처 4가지)",
    "series": "AI 한 단어",
-   "reel": "https://www.instagram.com/hidden.ailab/reel/DgTArr9ptoq/",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgTC67MJfoz/",
    "hook": "긴 대화에서 AI가 앞에서 한 말을 잊는 이유, 「컨텍스트 창」 하나로 설명돼요.",
    "summary": "[이름의 뿌리] context는 라틴어 con(함께) + texere(짜다)에서 왔어요. text(글)와 뿌리가 같아요. 앞뒤가 함께 짜인 글 = 맥락.",
    "tags": [
