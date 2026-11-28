@@ -35,5 +35,5 @@ function draw(){const s=q.value.trim().toLowerCase().replace('#','');list.innerH
   d.innerHTML=`<div class="num">#${e.n}</div><div><div class="t"></div><div class="meta">${e.date} · ${e.series}</div><div class="h"></div><div class="btns"><a class="btn v" target="_blank" rel="noopener" href="${e.reel}">릴스 보기</a>${mats}</div></div>`;
   d.querySelector('.t').textContent=e.title; d.querySelector('.h').textContent=e.hook; list.appendChild(d)})}
 q.oninput=draw;
-fetch('episodes.json').then(r=>r.json()).then(j=>{EP=j.episodes.slice().reverse();draw();if(location.hash){const el=document.getElementById('n'+location.hash.slice(1));el&&el.scrollIntoView()}});
+fetch('episodes.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(j=>{EP=j.episodes.slice().reverse();draw();if(location.hash){const el=document.getElementById('n'+location.hash.slice(1));el&&el.scrollIntoView()}});
 </script></body></html>
