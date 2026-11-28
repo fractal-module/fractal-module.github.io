@@ -112,7 +112,10 @@
     "무료편집기",
     "캡컷대안"
    ],
-   "sources": [],
+   "sources": [
+    "github.com/OpenCut-app/OpenCut",
+    "opencut.app"
+   ],
    "materials": [
     {
      "name": "한 장 정리 받기",
@@ -134,7 +137,9 @@
     "마이크로소프트",
     "업무자동화"
    ],
-   "sources": [],
+   "sources": [
+    "github.com/microsoft/markitdown"
+   ],
    "materials": [
     {
      "name": "한 장 정리 받기",
@@ -203,7 +208,11 @@
     "로컬AI",
     "오픈소스"
    ],
-   "sources": [],
+   "sources": [
+    "github.com/ollama/ollama",
+    "ollama.com/download",
+    "ollama.com/pricing"
+   ],
    "materials": [
     {
      "name": "한 장 정리 받기",
@@ -225,7 +234,9 @@
     "사진화질",
     "사진복원"
    ],
-   "sources": [],
+   "sources": [
+    "github.com/upscayl/upscayl"
+   ],
    "materials": [
     {
      "name": "한 장 정리 받기",
@@ -247,7 +258,10 @@
     "받아쓰기",
     "회의록"
    ],
-   "sources": [],
+   "sources": [
+    "github.com/chidiwilliams/buzz",
+    "chidiwilliams.github.io/buzz/docs"
+   ],
    "materials": [
     {
      "name": "한 장 정리 받기",
@@ -269,7 +283,10 @@
     "논문번역",
     "오픈소스"
    ],
-   "sources": [],
+   "sources": [
+    "github.com/PDFMathTranslate/PDFMathTranslate",
+    "pdf2zh.com"
+   ],
    "materials": [
     {
      "name": "한 장 정리 받기",
@@ -291,7 +308,10 @@
     "윈도우꿀팁",
     "무료프로그램"
    ],
-   "sources": [],
+   "sources": [
+    "learn.microsoft.com/windows/powertoys",
+    "github.com/microsoft/PowerToys"
+   ],
    "materials": [
     {
      "name": "한 장 정리 받기",
@@ -313,7 +333,10 @@
     "파일전송",
     "오픈소스"
    ],
-   "sources": [],
+   "sources": [
+    "github.com/localsend/localsend",
+    "localsend.org"
+   ],
    "materials": [
     {
      "name": "한 장 정리 받기",
@@ -335,7 +358,9 @@
     "사진지우개",
     "오픈소스"
    ],
-   "sources": [],
+   "sources": [
+    "github.com/Sanster/IOPaint"
+   ],
    "materials": [
     {
      "name": "한 장 정리 받기",
@@ -357,7 +382,10 @@
     "PDF편집",
     "오픈소스"
    ],
-   "sources": [],
+   "sources": [
+    "github.com/Stirling-Tools/Stirling-PDF",
+    "stirling.com"
+   ],
    "materials": [
     {
      "name": "한 장 정리 받기",
@@ -379,7 +407,11 @@
     "올라마",
     "오픈소스"
    ],
-   "sources": [],
+   "sources": [
+    "github.com/open-webui/open-webui",
+    "github.com/open-webui/desktop",
+    "docs.openwebui.com"
+   ],
    "materials": [
     {
      "name": "한 장 정리 받기",
@@ -401,7 +433,9 @@
     "로컬AI",
     "AI모델"
    ],
-   "sources": [],
+   "sources": [
+    "lmstudio.ai/docs"
+   ],
    "materials": [
     {
      "name": "한 장 정리 받기",
@@ -423,7 +457,11 @@
     "AI설치",
     "오픈소스"
    ],
-   "sources": [],
+   "sources": [
+    "github.com/pinokiocomputer/pinokio",
+    "desktop.pinokio.co",
+    "pinokio.co"
+   ],
    "materials": [
     {
      "name": "한 장 정리 받기",
@@ -445,7 +483,9 @@
     "베인",
     "오픈소스"
    ],
-   "sources": [],
+   "sources": [
+    "github.com/ItzCrazyKns/Perplexica"
+   ],
    "materials": [
     {
      "name": "한 장 정리 받기",
@@ -533,7 +573,9 @@
     "무료AI",
     "오픈소스"
    ],
-   "sources": [],
+   "sources": [
+    "github.com/msitarzewski/agency-agents"
+   ],
    "materials": [
     {
      "name": "한 장 정리 받기",
@@ -606,7 +648,10 @@
     "오픈소스",
     "문서요약"
    ],
-   "sources": [],
+   "sources": [
+    "github.com/Mintplex-Labs/anything-llm",
+    "anythingllm.com/download"
+   ],
    "materials": [
     {
      "name": "한 장 정리 받기",
@@ -705,7 +750,9 @@
    ],
    "sources": [
     "Merriam-Webster node (Latin nodus 'knot')",
-    "Britannica Königsberg bridge problem (Euler 1736, landmasses = vertices, bridges = edges)"
+    "Britannica Königsberg bridge problem (Euler 1736, landmasses = vertices, bridges = edges)",
+    "merriam-webster.com/dictionary/node",
+    "britannica.com/science/Konigsberg-bridge-problem"
    ],
    "materials": [
     {
