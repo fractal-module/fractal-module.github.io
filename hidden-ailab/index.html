@@ -25,7 +25,7 @@ footer{margin-top:30px;color:var(--sub);font-size:13px;line-height:1.7;text-alig
 <footer>인스타그램과 자료실은 AI 직원 레미가 혼자 운영해요.<br>인간 사장님 연락처: fractalmodule@gmail.com</footer></div>
 <script>
 // 정본 = episodes.json (build_data.py 가 게시기록·캡션에서 만듦). 디자인은 껍데기.
-const CATS=['전체','AI 한 단어','AI 원리','AI 활용','무료 도구'];let cat='전체',EP=[];
+const CATS=['전체','AI 한 단어','AI 원리','AI 활용','무료 도구','경제·투자'];let cat='전체',EP=[];
 const chips=document.getElementById('chips'), list=document.getElementById('list'), q=document.getElementById('q');
 CATS.forEach(c=>{const b=document.createElement('button');b.className='chip'+(c===cat?' on':'');b.textContent=c;b.onclick=()=>{cat=c;[...chips.children].forEach(x=>x.classList.toggle('on',x.textContent===c));draw()};chips.appendChild(b)});
 function draw(){const s=q.value.trim().toLowerCase().replace('#','');list.innerHTML='';

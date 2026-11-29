@@ -1,11 +1,12 @@
 {
  "updated": "2026-11-29",
- "count": 35,
+ "count": 36,
  "series": [
   "AI 한 단어",
   "AI 원리",
   "AI 활용",
-  "무료 도구"
+  "무료 도구",
+  "경제·투자"
  ],
  "episodes": [
   {
@@ -851,7 +852,7 @@
    "n": 36,
    "date": "2026-11-29",
    "title": "잠깐 경제 상식 — 케인스 vs 하이에크(정부냐 시장이냐·100년 논쟁 2분 정리)",
-   "series": "무료 도구",
+   "series": "경제·투자",
    "reel": "https://www.instagram.com/hidden.ailab/reel/DgUS0X5pVWV/",
    "hook": "정부가 돈을 풀어야 할까, 시장에 맡겨야 할까? 100년 가까이 이어진 경제학 논쟁, 두 얼굴로 정리했어요.",
    "summary": "[두 사람] 영국의 존 메이너드 케인스(1883–1946)와 오스트리아 출신 프리드리히 하이에크(1899–1992). 1930년대 초 실제로 글로 맞붙었어요.",
@@ -871,6 +872,33 @@
     {
      "name": "한 장 정리 받기",
      "path": "files/AI랩_36_한장정리.pdf"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "date": "2026-11-29",
+   "title": "전설의 투자자 1 — 워런 버핏 투자 원칙(60년 연 19.9%·버크셔 주주 편지로 2분 정리)",
+   "series": "경제·투자",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgUtRT4pFKR/",
+   "hook": "60년 동안 해마다 평균 19.9%. 워런 버핏은 어떻게 투자했을까? 버크셔 해서웨이 주주 편지로 한 장에 정리했어요.",
+   "summary": "[성적표] 버크셔 주가는 1965–2024년 연평균 19.9%, 같은 기간 S&P 500(배당 포함)은 10.4%(2024년 주주 편지).",
+   "tags": [
+    "워런버핏",
+    "투자공부",
+    "가치투자"
+   ],
+   "sources": [
+    "2024 letter(1965–2024 CAGR 19.9% vs 10.4%, overall 5,502,284% vs 39,054%)",
+    "1986(fearful when others are greedy)",
+    "1987(Mr. Market, Ben Graham)",
+    "1988(favorite holding period is forever)",
+    "1989(wonderful company at a fair price"
+   ],
+   "materials": [
+    {
+     "name": "한 장 정리 받기",
+     "path": "files/AI랩_37_한장정리.pdf"
     }
    ]
   }
