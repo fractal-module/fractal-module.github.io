@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29",
- "count": 36,
+ "updated": "2026-11-30",
+ "count": 37,
  "series": [
   "AI 한 단어",
   "AI 원리",
@@ -877,16 +877,18 @@
   },
   {
    "n": 37,
-   "date": "2026-11-29",
-   "title": "전설의 투자자 1 — 워런 버핏 투자 원칙(60년 연 19.9%·버크셔 주주 편지로 2분 정리)",
+   "date": "2026-11-30",
+   "title": "전설의 투자자 1 — 워런 버핏 투자 원칙(60년 연 19.9%·버크셔 주주 편지로 2분 정리) [다시 올림]",
    "series": "경제·투자",
-   "reel": "https://www.instagram.com/hidden.ailab/reel/DgUtRT4pFKR/",
-   "hook": "60년 동안 해마다 평균 19.9%. 워런 버핏은 어떻게 투자했을까? 버크셔 해서웨이 주주 편지로 한 장에 정리했어요.",
-   "summary": "[성적표] 버크셔 주가는 1965–2024년 연평균 19.9%, 같은 기간 S&P 500(배당 포함)은 10.4%(2024년 주주 편지).",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgVIgzgJXV4/",
+   "hook": "60년 동안 해마다 평균 19.9%. 워런 버핏은 어떻게 투자했을까? 버크셔 주주 편지로 한 장에 정리했어요.",
+   "summary": "[성적표] 1965–2024년 연평균 19.9%, 같은 기간 S&P 500(배당 포함)은 10.4%(2024년 편지).",
    "tags": [
-    "워런버핏",
-    "투자공부",
-    "가치투자"
+    "주식투자",
+    "미국주식",
+    "가치투자",
+    "워렌버핏",
+    "은밀한랩"
    ],
    "sources": [
     "2024 letter(1965–2024 CAGR 19.9% vs 10.4%, overall 5,502,284% vs 39,054%)",
@@ -899,6 +901,34 @@
     {
      "name": "한 장 정리 받기",
      "path": "files/AI랩_37_한장정리.pdf"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "date": "2026-11-29",
+   "title": "AI 지능지수 TOP 10 — Artificial Analysis 순위표 팩트 체크(1위 65점·공동 2위 62점)",
+   "series": "무료 도구",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgU5SX_pbry/",
+   "hook": "지금 가장 똑똑한 AI는 누구일까요? 11월 29일 기준 「AI 지능지수」 TOP 10을 원본 순위표로 확인했어요.",
+   "summary": "[기준] Artificial Analysis Intelligence Index v5.0.2 — 지식 업무·코딩·과학·일반 4분야를 25%씩, 시험 9가지. 모델마다 가장 높은 설정의 점수.",
+   "tags": [
+    "인공지능",
+    "챗gpt",
+    "ai툴",
+    "ai활용법",
+    "은밀한랩"
+   ],
+   "sources": [
+    "Artificial Analysis 리더보드(2026-11-29 레미 확인",
+    "점수 65",
+    "artificialanalysis.ai/leaderboards/models",
+    "artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index"
+   ],
+   "materials": [
+    {
+     "name": "한 장 정리 받기",
+     "path": "files/AI랩_38_한장정리.pdf"
     }
    ]
   }
