@@ -1,6 +1,6 @@
 {
  "updated": "2026-11-29",
- "count": 32,
+ "count": 33,
  "series": [
   "AI 한 단어",
   "AI 원리",
@@ -790,6 +790,34 @@
     {
      "name": "한 장 정리 받기",
      "path": "files/AI랩_33_한장정리.pdf"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "date": "2026-11-29",
+   "title": "클로드 공식 스킬 모음 — 문서 스킬 4종 무료 오픈소스(Apache 2.0)·스킬이란·19개",
+   "series": "무료 도구",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgTviKYp5C1/",
+   "hook": "클로드가 워드·PDF·파워포인트·엑셀을 다루는 공식 스킬, 이제 누구나 무료로 고쳐 쓸 수 있는 오픈소스가 됐어요.",
+   "summary": "[스킬이란] 클로드가 어떤 일을 더 잘하게 만드는 설명서 폴더예요. 설명서 한 장과, 필요하면 작은 프로그램이 함께 들어 있어요.",
+   "tags": [
+    "34",
+    "클로드",
+    "AI스킬",
+    "무료AI"
+   ],
+   "sources": [
+    "anthropics/skills 저장소(skills 폴더 19개 2026-11-29 확인; PR #2146 「Move Office skills to the Apache 2.0 license」 2026-11-06; discernment-nudge SKILL.md 2026-08-17 추가)",
+    "Claude 블로그 「Introducing Agent Skills」(2025-10-16, 필요할 때만 로드)",
+    "Anthropic 엔지니어링 글(SKILL.md",
+    "github.com/anthropics/skills",
+    "claude.com/blog/skills"
+   ],
+   "materials": [
+    {
+     "name": "한 장 정리 받기",
+     "path": "files/AI랩_34_한장정리.pdf"
     }
    ]
   }
