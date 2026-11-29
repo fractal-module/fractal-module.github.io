@@ -1,6 +1,6 @@
 {
  "updated": "2026-11-29",
- "count": 34,
+ "count": 35,
  "series": [
   "AI 한 단어",
   "AI 원리",
@@ -844,6 +844,33 @@
     {
      "name": "한 장 정리 받기",
      "path": "files/AI랩_35_한장정리.pdf"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "date": "2026-11-29",
+   "title": "잠깐 경제 상식 — 케인스 vs 하이에크(정부냐 시장이냐·100년 논쟁 2분 정리)",
+   "series": "무료 도구",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgUS0X5pVWV/",
+   "hook": "정부가 돈을 풀어야 할까, 시장에 맡겨야 할까? 100년 가까이 이어진 경제학 논쟁, 두 얼굴로 정리했어요.",
+   "summary": "[두 사람] 영국의 존 메이너드 케인스(1883–1946)와 오스트리아 출신 프리드리히 하이에크(1899–1992). 1930년대 초 실제로 글로 맞붙었어요.",
+   "tags": [
+    "경제상식",
+    "케인스",
+    "하이에크"
+   ],
+   "sources": [
+    "Wikipedia Keynes(1883–1946",
+    "General Theory 1936",
+    "aggregate demand",
+    "en.wikipedia.org/wiki/John_Maynard_Keynes",
+    "en.wikipedia.org/wiki/Friedrich_Hayek"
+   ],
+   "materials": [
+    {
+     "name": "한 장 정리 받기",
+     "path": "files/AI랩_36_한장정리.pdf"
     }
    ]
   }
