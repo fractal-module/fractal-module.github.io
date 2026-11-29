@@ -1,6 +1,6 @@
 {
  "updated": "2026-11-29",
- "count": 33,
+ "count": 34,
  "series": [
   "AI 한 단어",
   "AI 원리",
@@ -818,6 +818,32 @@
     {
      "name": "한 장 정리 받기",
      "path": "files/AI랩_34_한장정리.pdf"
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "date": "2026-11-29",
+   "title": "해외 바이브 코딩 수익 #1 — AI로 만든 비행 게임 17일 만에 ARR 100만 달러(피터 레벨스·본인 주장·숫자 읽는 법)",
+   "series": "AI 원리",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgUFmxyJ7bE/",
+   "hook": "AI로 30분 만에 만든 첫 판, 17일 만에 「연 100만 달러 속도」 — 해외에서 화제가 된 바이브 코딩 게임 이야기예요.",
+   "summary": "[주인공] 혼자 웹서비스를 여러 개 만들어 온 해외 개발자 피터 레벨스. 2025년 2월 22일, 브라우저에서 바로 하는 비행 시뮬레이터(fly.pieter.com)를 만들기 시작했어요.",
+   "tags": [
+    "바이브코딩",
+    "AI수익",
+    "AI게임"
+   ],
+   "sources": [
+    "Pieter Levels 블로그(2025-02-22 시작, 「reached $1M ARR in just 17 days」, mostly live on X)",
+    "404 Media 2025-03-05 Emanuel Maiberg(「initially made in just 30 minutes with AI tools」, 「more than $50,000 a month, its creator claims」, 「huge online following」, 「Yours Probably Won't」)",
+    "levels.io/full-multiplayer-python-websockets-game-ai",
+    "404media.co/this-game-created-by-ai-vibe-coding-makes-50-000-a-month-yours-probably-wont"
+   ],
+   "materials": [
+    {
+     "name": "한 장 정리 받기",
+     "path": "files/AI랩_35_한장정리.pdf"
     }
    ]
   }
