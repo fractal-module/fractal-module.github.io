@@ -1,6 +1,6 @@
 {
  "updated": "2026-11-29",
- "count": 31,
+ "count": 32,
  "series": [
   "AI 한 단어",
   "AI 원리",
@@ -763,6 +763,33 @@
     {
      "name": "한 장 정리 받기",
      "path": "files/AI랩_32_한장정리.pdf"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "date": "2026-11-29",
+   "title": "AI 한 단어 #3 할루시네이션(AI가 자신 있게 틀리는 이유·뿌리·실험·채점·숫자)",
+   "series": "AI 한 단어",
+   "reel": "https://www.instagram.com/hidden.ailab/reel/DgTtMirJG_o/",
+   "hook": "AI가 틀린 답을 자신 있게 말하는 이유, 「할루시네이션」 하나로 설명돼요.",
+   "summary": "[이름의 뿌리] hallucination은 라틴어 alucinari(마음이 헤매다, 꿈꾸듯 엉뚱한 말을 하다)에서 왔어요. 사람에겐 환각, AI에겐 그럴듯하지만 틀린 답.",
+   "tags": [
+    "33",
+    "AI용어",
+    "할루시네이션",
+    "AI공부"
+   ],
+   "sources": [
+    "OpenAI 「Why language models hallucinate」 (2025-09-05; plausible but false statements; accuracy-only scoreboards reward guessing; Kalai dissertation/birthday 3 wrong answers; SimpleQA gpt-5-thinking-mini abstain 52/acc 22/err 26 vs o4-mini 1/24/75; spelling vs low-frequency facts)",
+    "Wiktionary ālūcinor ('to wander in mind, talk idly, prate, dream')",
+    "openai.com/index/why-language-models-hallucinate",
+    "en.wiktionary.org/wiki/alucinor"
+   ],
+   "materials": [
+    {
+     "name": "한 장 정리 받기",
+     "path": "files/AI랩_33_한장정리.pdf"
     }
    ]
   }
